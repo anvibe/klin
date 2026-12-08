@@ -474,7 +474,7 @@ button.rotor[aria-pressed="true"] { background: none; box-shadow: none; }
 
 /* The studio name is the logo; it starts on the same line as the page headlines */
 .site-header .brand { display: flex; align-items: center; width: auto; padding: 0 24px 0 var(--pad); }
-.brand-name { font-family: var(--font-display); font-size: 16px; line-height: 1.35; letter-spacing: 0.08em; text-transform: uppercase; white-space: nowrap; }
+.brand-name { font-family: var(--font-display); font-size: 24px; line-height: 1.35; letter-spacing: 0.08em; text-transform: uppercase; white-space: nowrap; }
 @media (max-width: 480px) {
   .site-header .brand { padding-right: 12px; }
   .brand-name { font-size: 14px; letter-spacing: 0.04em; }
@@ -512,3 +512,11 @@ button.rotor[aria-pressed="true"] { background: none; box-shadow: none; }
 .contact-photo + ol .aside-num { font-family: var(--font-display); font-size: 14px; line-height: 16px; letter-spacing: 0.06em; }
 .kind-list .check { font-family: var(--font-display); font-size: 22px; letter-spacing: 0.02em; }
 .kinds legend { font-size: 22px; }
+
+/* Title at the bottom of each item: number, category or description, then title */
+.tab-label, .filters .tile > span:not(.tile-fill, .aside-num) { display: flex; flex-direction: column-reverse; align-items: flex-start; gap: 6px; }
+.tab-title, .filters .filter-sub { margin: 0; }
+.rotor .service-label { order: 1; }
+
+/* Keep the name's focus ring inside the header, like the tiles */
+.site-header .brand:focus-visible { outline-offset: -4px; }
