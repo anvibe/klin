@@ -1,5 +1,4 @@
 import { Plus } from "lucide-react";
-import Logo from "./Logo";
 import { STUDIO } from "../data";
 import { Link } from "../router";
 import { useReveal } from "../motion";
@@ -16,7 +15,6 @@ export default function Header({ path }) {
   return (
     <header ref={header} className="site-header">
       <Link className="brand" href="/" aria-label={`${STUDIO}, home`}>
-        <Logo size={26} />
         <span className="brand-name">{STUDIO}</span>
       </Link>
       <nav className="main-nav" aria-label="Primary">

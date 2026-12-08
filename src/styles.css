@@ -473,10 +473,17 @@ button.rotor[aria-pressed="true"] { background: none; box-shadow: none; }
   .rotor .service-text { grid-area: 2 / 1 / auto / -1; }
 }
 
-/* Studio name beside the mark; small phones keep the mark alone */
-.site-header .brand { display: flex; align-items: center; gap: 12px; width: auto; padding: 0 20px; }
+/* The studio name is the logo; it starts on the same line as the page headlines */
+.site-header .brand { display: flex; align-items: center; width: auto; padding: 0 24px 0 var(--pad); }
 .brand-name { font-family: var(--font-display); font-size: 16px; line-height: 1.35; letter-spacing: 0.08em; text-transform: uppercase; white-space: nowrap; }
-@media (max-width: 680px) {
-  .site-header .brand { padding: 0 16px; }
-  .brand-name { display: none; }
+@media (max-width: 480px) {
+  .site-header .brand { padding-right: 12px; }
+  .brand-name { font-size: 14px; letter-spacing: 0.04em; }
+}
+/* Phones: tighten the header so "Start a project" is never cut off */
+@media (max-width: 480px) {
+  .header-column { flex: 1; min-width: 0; }
+  .header-cta { padding: 0 8px; gap: 6px; letter-spacing: 0.02em; }
+  .header-cta svg { display: none; }
+  .main-nav { gap: 14px; padding: 0 12px; }
 }
