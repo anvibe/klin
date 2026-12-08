@@ -11,7 +11,7 @@
   --font-display: "Anton", Impact, "Arial Narrow", sans-serif;
   --mono: "IBM Plex Mono", ui-monospace, monospace;
   --bar: 56px;
-  --pad: clamp(20px, 4.6vw, 56px);
+  --pad: clamp(16px, 2vw, 24px);
   --column: clamp(300px, 24vw, 340px);
   --space: clamp(64px, 9vw, 128px);
 }
