@@ -1,6 +1,5 @@
 import { useLayoutEffect, useRef } from "react";
 import { gsap } from "gsap";
-import Logo from "./Logo";
 import { projects, STUDIO } from "../data";
 
 const MAX_WAIT = 4000;
@@ -24,7 +23,6 @@ export default function Loader({ onReveal, onDone }) {
     const paint = () => (count.current.textContent = String(Math.round(progress.value)).padStart(3, "0"));
 
     const ctx = gsap.context(() => {
-      gsap.to(".loader-mark", { scale: 1.12, duration: 0.7, ease: "sine.inOut", repeat: -1, yoyo: true });
       gsap.to(progress, { value: 90, duration: 1.2, ease: "power2.out", onUpdate: paint });
       gsap.to(".loader-bar", { scaleX: 0.9, duration: 1.2, ease: "power2.out" });
     }, root);
@@ -50,12 +48,9 @@ export default function Loader({ onReveal, onDone }) {
 
   return (
     <div ref={root} className="loader" role="status" aria-label={`Loading ${STUDIO}`}>
-      <span className="loader-mark" aria-hidden="true">
-        <Logo size={96} />
-      </span>
       <div className="loader-foot" aria-hidden="true">
         <span>
-          {STUDIO.split(" ").map((word) => (
+          {STUDIO.split(" ").reverse().map((word) => (
             <span key={word} className="loader-line">
               {word}
             </span>

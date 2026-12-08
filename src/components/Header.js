@@ -17,6 +17,7 @@ export default function Header({ path }) {
     <header ref={header} className="site-header">
       <Link className="brand" href="/" aria-label={`${STUDIO}, home`}>
         <Logo size={26} />
+        <span className="brand-name">{STUDIO}</span>
       </Link>
       <nav className="main-nav" aria-label="Primary">
         {NAV.map((n) => (
