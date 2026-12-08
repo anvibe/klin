@@ -420,7 +420,7 @@ button.tile:focus-visible { outline-offset: -4px; }
 }
 /* Small phones have no room for "Home"; the logo goes there too */
 @media (max-width: 480px) {
-  .main-nav a[href="/"] { display: none; }
+  .main-nav a[href$="/"] { display: none; }
 }
 @media (prefers-reduced-motion: reduce) {
   .hero-img, .hero-img.is-active { animation: none; transition: none; transform: none; }

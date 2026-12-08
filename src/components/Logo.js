@@ -1,4 +1,4 @@
-// Meridian Kiln mark: a film camera. Takes its colour from the text around it.
+// Mezzomedia mark: a film camera. Takes its colour from the text around it.
 export default function Logo({ size = 24 }) {
   return (
     <svg width={size} height={size} viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false">

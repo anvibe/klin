@@ -1,4 +1,4 @@
-export const STUDIO = "Meridian Kiln";
+export const STUDIO = "Mezzomedia";
 
 // Pictures live in public/images.
 export const img = (file) => `${import.meta.env.BASE_URL}images/${file}`;
