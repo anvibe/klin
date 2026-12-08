@@ -65,8 +65,8 @@ export default function Statement() {
                   />
                 )}
                 <span className="aside-num">
-                  {String(i + 1).padStart(3, "0")}
                   {active && <Icon size={14} aria-hidden="true" />}
+                  {String(i + 1).padStart(3, "0")}
                 </span>
                 <span className="service-label">{s.name}</span>
                 <span className="service-text">{s.text}</span>
