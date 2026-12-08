@@ -51,7 +51,7 @@ export default function Loader({ onReveal, onDone }) {
   return (
     <div ref={root} className="loader" role="status" aria-label={`Loading ${STUDIO}`}>
       <span className="loader-mark" aria-hidden="true">
-        <Logo size={44} />
+        <Logo size={96} />
       </span>
       <div className="loader-foot" aria-hidden="true">
         <span>
