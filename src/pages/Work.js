@@ -92,8 +92,8 @@ export default function Work() {
                     <span className="filter-sub">{SUBTITLES[c]}</span>
                   </span>
                   <span className="aside-num">
-                    {active && <Icon size={14} aria-hidden="true" />}
                     {String(inCategory(c).length).padStart(3, "0")}
+                    {active && <Icon size={12} aria-hidden="true" />}
                   </span>
                 </button>
               );

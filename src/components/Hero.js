@@ -76,8 +76,8 @@ export default function Hero() {
                 {p.kind}
               </span>
               <span className="tab-num">
-                {active && <Icon size={14} aria-hidden="true" />}
                 {String(i + 1).padStart(3, "0")}
+                {active && <Icon size={12} aria-hidden="true" />}
               </span>
             </button>
           );
