@@ -451,5 +451,6 @@ button.rotor[aria-pressed="true"] { background: none; box-shadow: none; }
 /* First-visit loader */
 .loader { position: fixed; inset: 0; z-index: 100; display: grid; place-items: center; background: #0b0b0b; }
 .loader-mark { display: grid; color: var(--accent); }
-.loader-foot { position: absolute; inset: auto var(--pad) 24px; display: flex; justify-content: space-between; align-items: flex-end; font-family: var(--font-display); font-size: clamp(32px, 6vw, 72px); line-height: 1; text-transform: uppercase; }
+.loader-foot { position: absolute; inset: auto var(--pad) clamp(24px, 5vh, 56px); display: flex; justify-content: space-between; align-items: flex-end; font-family: var(--font-display); font-size: clamp(56px, 7.4vw, 108px); line-height: 0.98; text-transform: uppercase; }
+.loader-line { display: block; }
 .loader-bar { position: absolute; inset: auto 0 0; height: 3px; background: var(--accent); transform: scaleX(0); transform-origin: left center; }

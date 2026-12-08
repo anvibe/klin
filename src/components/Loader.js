@@ -54,7 +54,13 @@ export default function Loader({ onReveal, onDone }) {
         <Logo size={44} />
       </span>
       <div className="loader-foot" aria-hidden="true">
-        <span>{STUDIO}</span>
+        <span>
+          {STUDIO.split(" ").map((word) => (
+            <span key={word} className="loader-line">
+              {word}
+            </span>
+          ))}
+        </span>
         <span ref={count}>000</span>
       </div>
       <span className="loader-bar" aria-hidden="true" />
